@@ -1,0 +1,6 @@
+﻿Date,Radius 1 Arrival (3m),Latency to radius 2 (2m) in s,latency to radius 3 (stealing) (1m) in s,Gaze,weather,density,location,conspecifics
+5.4.2024,17:02,2.1,48.2,food,sunny,low,kaiserpavilon,6
+5.4.2024,17:15,no (flew away),no (flew away),away,sunny,low,kaiserpavilon,1
+5.4.2024,17:28,8.1,no (flew away),crow,sunny,low,kaiserpavilon,4
+5.4.2024,17:40,no (flew away),no (flew away),food,sunny,low,kaiserpavilon,4
+5.4.2024,17:58,32.1,41,away,sunny,low,kaiserpavilon,4
